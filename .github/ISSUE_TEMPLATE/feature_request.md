@@ -10,6 +10,9 @@ assignees: ''
 **Is your feature request related to a problem? Please describe.**
 A clear and concise description of what the problem is. Ex. I'm always frustrated when [...]
 
+Please include a reproducible example written as a shell session (commands
+you run and the output you get) — see [CONTRIBUTING.md](../../CONTRIBUTING.md#feature-requests).
+
 **Describe the solution you'd like**
 A clear and concise description of what you want to happen.
 
